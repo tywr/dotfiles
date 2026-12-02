@@ -7,15 +7,14 @@ background-blur = 100
 theme = /Users/tywr/.config/colorthemes/ghostty/gravity
 palette-generate = true
 palette-harmonious = true
-font-size = 17.5
+font-size = 17
 # font-size = 10
 
 font-family = "Nordwand Mono"
 font-style = "Retina"
 font-style-italic = "Retina Italic"
-font-feature = ss02,dlig,ss03,cv01=2,cv05=1,ss20
-
-# font-feature = cv06,cv12,cv14,cv20,ss20
+font-style-bold = "Bold"
+font-feature = cv01=2,cv05=1,ss20,ss03,ss02=1,dlig
 
 
 adjust-cursor-thickness = 4

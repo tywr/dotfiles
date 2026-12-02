@@ -85,3 +85,30 @@ vim.keymap.set("n", "<leader>sn", function()
     end
 end, { desc = "Switch case" }
 )
+
+-- Git diff, lazygit style: unified view, each change shows + lines above - lines
+vim.keymap.set("n", "<leader>gd", function()
+    local out, minus, plus, in_hunk = {}, {}, {}, false
+    local function flush()
+        vim.list_extend(out, plus)
+        vim.list_extend(out, minus)
+        minus, plus = {}, {}
+    end
+    for _, l in ipairs(vim.fn.systemlist({ "git", "diff", "HEAD" })) do
+        local c = l:sub(1, 1)
+        if in_hunk and c == "-" then
+            if #plus > 0 then flush() end
+            table.insert(minus, l)
+        elseif in_hunk and c == "+" then
+            table.insert(plus, l)
+        else
+            flush()
+            if l:sub(1, 2) == "@@" then in_hunk = true elseif l:sub(1, 5) == "diff " then in_hunk = false end
+            table.insert(out, l)
+        end
+    end
+    flush()
+    vim.cmd("tabnew")
+    vim.api.nvim_buf_set_lines(0, 0, -1, false, out)
+    vim.bo.buftype, vim.bo.bufhidden, vim.bo.filetype = "nofile", "wipe", "diff"
+end, { desc = "Git diff (lazygit style)" })
