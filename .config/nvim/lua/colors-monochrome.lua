@@ -4,6 +4,7 @@ vim.g.colors = {
     background_solid = 0,
     foreground = 7,
     alt = 233,
+    alt_background = 232,
 
     -- Main accent color
     primary = 2,

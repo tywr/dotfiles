@@ -14,7 +14,7 @@ font-family = "Nordwand Mono"
 font-style = "Retina"
 font-style-italic = "Retina Italic"
 font-style-bold = "Bold"
-font-feature = cv01=2,cv05=1,ss20,ss03,ss02=1,dlig
+font-feature = cv01=2,cv05=1,ss03,dlig,ss20
 
 
 adjust-cursor-thickness = 4
@@ -40,5 +40,8 @@ macos-icon-ghost-color = #88c0d0
 scrollback-limit = 1000000
 link-previews = false
 adjust-underline-position = 7%
+adjust-box-thickness = -30%
+adjust-strikethrough-thickness = -30%
+adjust-underline-thickness = -30%
 
 keybind = cmd+shift+space=text:fzf\x0d

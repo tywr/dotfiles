@@ -6,6 +6,17 @@ end
 
 local colors = vim.g.colors
 
+-- Git gutter
+hl("GitGutterAddLine",          { ctermbg = colors.alt_background })
+hl("GitGutterChangeLine",       { ctermbg = colors.alt_background })
+hl("GitGutterDeleteLine",       { ctermbg = colors.alt_background })
+hl("GitGutterChangeDeleteLine", { link = "GitGutterChangeLine" })
+
+hl("GitGutterAddLineNr",          { ctermfg = colors.primary })
+hl("GitGutterChangeLineNr",       { ctermfg = colors.foreground })
+hl("GitGutterDeleteLineNr",       { ctermfg = colors.error })
+hl("GitGutterChangeDeleteLineNr", { link = "GitGutterChangeLineNr" })
+
 -- Generic
 hl("Normal", { ctermfg = colors.foreground, ctermbg = colors.background })
 hl("Search", { ctermfg = colors.contrast_bright, cterm = { bold = true, underline = true } })

@@ -26,10 +26,6 @@ if [[ -r "$ZINIT_HOME/zinit.zsh" ]]; then
     zinit ice pick"async.zsh" src"pure.zsh"
     zinit light sindresorhus/pure
 
-    # Load nonessential interactive helpers after the first prompt.
-    zinit ice lucid wait'0'
-    zinit light joshskidmore/zsh-fzf-history-search
-
     # Syntax highlighting must be loaded after other widget-modifying plugins.
     zinit light zsh-users/zsh-syntax-highlighting
 
@@ -71,6 +67,10 @@ zstyle ':prompt:pure:git:dirty' color red
 zstyle ':fzf-tab:*' use-fzf-default-opts yes
 
 eval "$(fzf --zsh)"
+
+# Atuin owns Ctrl-R. zsh-vi-mode rebinds keys on init, so load it afterwards.
+# Up arrow stays on the prefix search bound above.
+zvm_after_init_commands+=('eval "$(atuin init zsh --disable-up-arrow)"')
 . "$HOME/.local/bin/env"
 
 # bun completions

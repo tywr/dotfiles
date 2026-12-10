@@ -6,7 +6,7 @@ palette = 4=#a8c9d3
 palette = 5=#b4cad1
 palette = 6=#c0cbce
 palette = 7=#cccccc
-palette = 8=#505050
+palette = 8=#454545
 palette = 9=#d7af87
 palette = 10=#abeaff
 palette = 11=#eeeeee
@@ -14,7 +14,6 @@ palette = 12=#eeeeee
 palette = 13=#eeeeee
 palette = 14=#eeeeee
 palette = 15=#eeeeee
-palette = 16=#121212
 background = #121212
 foreground = #cccccc
 cursor-color = #cccccc
