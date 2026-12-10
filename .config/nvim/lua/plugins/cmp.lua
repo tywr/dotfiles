@@ -1,7 +1,9 @@
 return {
     {
         "saghen/blink.cmp",
-        build = "cargo build --release",
+        -- v1 releases ship a prebuilt fuzzy library. v2 (main) must be
+        -- compiled locally, and the cargo build doesn't load on this macOS.
+        version = "1.*",
         opts = {
             keymap = {
                 ['<C-e>'] = false,

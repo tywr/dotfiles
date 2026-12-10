@@ -6,16 +6,19 @@ end
 
 local colors = vim.g.colors
 
--- Git gutter
-hl("GitGutterAddLine",          { ctermbg = colors.alt_background })
-hl("GitGutterChangeLine",       { ctermbg = colors.alt_background })
-hl("GitGutterDeleteLine",       { ctermbg = colors.alt_background })
-hl("GitGutterChangeDeleteLine", { link = "GitGutterChangeLine" })
+-- Gitsigns
+hl("GitSignsAdd",    { ctermfg = colors.primary })
+hl("GitSignsChange", { ctermfg = colors.foreground })
+hl("GitSignsDelete", { ctermfg = colors.error })
 
-hl("GitGutterAddLineNr",          { ctermfg = colors.primary })
-hl("GitGutterChangeLineNr",       { ctermfg = colors.foreground })
-hl("GitGutterDeleteLineNr",       { ctermfg = colors.error })
-hl("GitGutterChangeDeleteLineNr", { link = "GitGutterChangeLineNr" })
+hl("GitSignsAddLn",          { ctermbg = colors.alt_background })
+hl("GitSignsChangeLn",       { ctermbg = colors.alt_background })
+hl("GitSignsChangedeleteLn", { link = "GitSignsChangeLn" })
+
+hl("GitSignsAddNr",          { ctermfg = colors.primary })
+hl("GitSignsChangeNr",       { ctermfg = colors.foreground })
+hl("GitSignsDeleteNr",       { ctermfg = colors.error })
+hl("GitSignsChangedeleteNr", { link = "GitSignsChangeNr" })
 
 -- Generic
 hl("Normal", { ctermfg = colors.foreground, ctermbg = colors.background })

@@ -1,7 +1,6 @@
 return {
     { "psliwka/vim-smoothie",      lazy = false },
     { "svermeulen/vim-subversive", lazy = false },
-    { "airblade/vim-gitgutter",    lazy = false },
     { "tpope/vim-sensible",        lazy = false },
     {
         "kylechui/nvim-surround",
