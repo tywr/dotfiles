@@ -9,6 +9,7 @@ alias ls="eza"
 alias oldvim="vim"
 export EDITOR=nvim
 alias lg="lazygit"
+alias gv='nvim $(git diff --name-only --diff-filter=d HEAD | sed "s|^|$(git rev-parse --show-cdup)|")'
 alias r="yazi"
 alias ra="yazi"
 alias ecr42="aws ecr get-login-password --region us-east-1 | docker login --username AWS --password-stdin 041667147252.dkr.ecr.us-east-1.amazonaws.com"

@@ -14,7 +14,7 @@ font-family = "Nordwand Mono"
 font-style = "Retina"
 font-style-italic = "Retina Italic"
 font-style-bold = "Bold"
-font-feature = cv01=2,cv05=1,ss03,dlig,ss20
+font-feature = cv05=1,ss03,dlig,ss20
 
 
 adjust-cursor-thickness = 4
